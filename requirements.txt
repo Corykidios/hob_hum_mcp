@@ -1,0 +1,10 @@
+# hob_hum_mcp — required at startup
+fastmcp>=2.0.0
+google-genai
+
+# Auto-installed on first use (see server.py _pip() calls)
+# sounddevice
+# numpy
+# webrtcvad-wheels
+# faster-whisper
+# openai  (only if use_local_model=false in listen/transcribe_file)
